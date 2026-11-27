@@ -1,17 +1,29 @@
-# first_flutter_app
+# Flutter_Lab3 — Знакомство с Flutter
 
-A new Flutter project.
+Учебный проект по лабораторной работе №3: первое приложение на Flutter
+с текстом, градиентом и стилями.
 
-## Getting Started
+## Автор
+Ковалев Никита, группа ИСП-243
 
-This project is a starting point for a Flutter application.
+## Стек и версии
+- Flutter 3.x.x
+- Dart 3.x.x
+- Платформа: Web (edge)
+- IDE: VS Code
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
+![Приложение](img/step9_Ковалев.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Запуск
+1. Клонировать репозиторий: `git clone <URL>`
+2. Перейти в папку: `cd Flutter_Lab3`
+3. Выполнить: `flutter pub get`
+4. Запустить: `flutter run -d chrome`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Что изучили
+1. Структура Flutter-проекта и точка входа `main()`.
+2. Виджеты `MaterialApp`, `Scaffold`, `Center`, `Text`, `Container`.
+3. Управление состоянием через `StatefulWidget` и `setState()`.
+4. Hot Reload и Hot Restart, Flutter DevTools и Inspector.
+5. Настройка `BoxDecoration`, `LinearGradient`, `TextStyle`.
